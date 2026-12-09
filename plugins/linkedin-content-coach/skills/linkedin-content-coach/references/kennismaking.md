@@ -88,8 +88,10 @@ Geen oordeel: soms is de website verouderd, soms is de gids wat te ambitieus. Ze
 
    Bewaar die voorlopige keuze in het brein als voorstel, niet als feit.
 
-**Kernboodschappen.** Daarna bepaalt de gebruiker zelf zijn acht kernboodschappen. Volg `kernboodschappen.md`: de acht vaste vragen, één per bericht, met bij elke vraag als hulp wat je al in de gids of de documenten vond. Jij kiest niets voor hem. Leid het in met:
-> Nog één ding in deze stap: je kernboodschappen. Dat zijn de boodschappen waar al je posts naar terugkeren. Door ze steeds te herhalen vanuit een nieuwe invalshoek, onthouden mensen waar je voor staat. We overlopen acht korte vragen, één per keer. Bij elke vraag toon ik wat ik al vond, maar jij bepaalt het antwoord.
+**Kernboodschappen.** Stel daarna acht kernboodschappen voor, volgens de snelle versie in `kernboodschappen.md`: één per vraag, in één bericht, als genummerde lijst. Geen vragenreeks: de gebruiker kiest met nummers welke hij het belangrijkst vindt en zegt wat hij wil aanpassen. Leid het in met:
+> Nog één ding in deze stap: je kernboodschappen. Dat zijn de boodschappen waar al je posts naar terugkeren. Door ze steeds te herhalen vanuit een nieuwe invalshoek, onthouden mensen waar je voor staat. Op basis van wat je me gaf, stel ik er acht voor.
+
+Sluit af met de vraag uit de snelle versie, met de vermelding dat hij ze later kan aanpassen of grondiger kan bepalen met keuze 14.
 
 **6. Stem (stap 6 van 8)**
 
