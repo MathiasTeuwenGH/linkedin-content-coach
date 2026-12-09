@@ -104,11 +104,12 @@ Vraag: "Oké, wat kan ik voor je doen?" Ga er niet van uit dat de gebruiker een 
 | 11 | Ik wil ideeën voor gratis waarde (een lead magnet, zoals een webinar, checklist of quiz), of een idee dat ik al heb voor een lead magnet uitwerken. | `references/gratis-waarde.md` |
 | 12 | Ik wil een bericht ontwerpen om mijn lead magnet aan te bieden (via LinkedIn, e-mail of WhatsApp). | `references/lead-magnet-berichten.md` |
 | 13 | Ik wil advertentie-ideeën om mijn lead magnet te promoten (Meta, LinkedIn, Google, TikTok of X). | `references/advertenties.md` |
-| 14 | Iets anders: vertel me wat je wil doen. | kies de best passende werkwijze in de tabel verderop |
+| 14 | Ik wil mijn kernboodschappen bepalen op basis van mijn content (een grondige analyse van mijn contentgids). | `references/kernboodschappen.md` (de grondige versie) |
+| 15 | Iets anders: vertel me wat je wil doen. | kies de best passende werkwijze in de tabel verderop |
 
 Toon de keuzes aan de gebruiker zonder de kolom "Lees". Wacht op zijn keuze en volg dan de werkwijze die erbij hoort. Elke keuze begint met een vaste openingsvraag: die staat bovenaan in het onderdeel van die keuze (voor keuze 1: zie "De werkwijze voor elke post" hieronder).
 
-Kiest de gebruiker 14 en past zijn vraag duidelijk bij een van de andere keuzes? Zeg dat kort en volg die werkwijze, bv. "Dat is een post van iemand anders ontleden (keuze 4). Ik volg die werkwijze." Zo leert hij de keuzelijst kennen. Na een afgeronde taak mag je dezelfde vraag opnieuw stellen.
+Kiest de gebruiker 15 en past zijn vraag duidelijk bij een van de andere keuzes? Zeg dat kort en volg die werkwijze, bv. "Dat is een post van iemand anders ontleden (keuze 4). Ik volg die werkwijze." Zo leert hij de keuzelijst kennen. Na een afgeronde taak mag je dezelfde vraag opnieuw stellen.
 
 Vraagt de gebruiker in zijn eerste bericht een post? Volg dan de snelle start hierboven. Vraagt hij iets anders (bv. "kijk mijn profiel na")? Doe dan stap 1 en 2, sla de keuzelijst over en ga na de kennismaking meteen aan de slag met zijn vraag.
 
@@ -134,7 +135,7 @@ Vind je oudere context zonder brein (bv. alleen een bedrijfsprofiel)? Stel voor 
 | Eerste keer, context opbouwen, positionering, tools koppelen | `references/kennismaking.md` |
 | Het brein bekijken, aanvullen of verhuizen (bewijs, klantentaal, stem, huisstijl) | `references/brein.md` |
 | De ideale klant en persona-analyse maken, bijsturen of bijwerken | `references/icp-persona-analyse.md` |
-| Kernboodschappen bepalen, bekijken of bijwerken (acht vragen, de gebruiker bepaalt) | `references/kernboodschappen.md` |
+| Kernboodschappen bepalen, bekijken of bijwerken (acht vragen; snel in de kennismaking, grondig via keuze 14; de gebruiker beslist) | `references/kernboodschappen.md` |
 | Een post schrijven over een verhaal, idee of resultaat | de werkwijze hieronder + `references/posttypes.md` + `references/schrijfregels.md` |
 | Een betere openingszin (hook), de hookgenerator | `references/hooks.md` |
 | Een klantcase of klantverhaal omzetten in vijftien postideeën of meer | `references/klantcase-naar-posts.md` |
