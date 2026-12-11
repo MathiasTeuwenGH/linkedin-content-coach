@@ -95,17 +95,42 @@ Sluit af met de vraag uit de snelle versie, met de vermelding dat hij ze later k
 
 **6. Stem (stap 6 van 8)**
 
-Uit de contentgids, die vaak ingesproken wordt, pik je al woorden, uitdrukkingen en een manier van denken op. Gebruik die als aanvulling, maar niet als schrijfstijl: hoe iemand praat, is niet altijd hoe hij schrijft. Eigen posts blijven de belangrijkste bron.
+Doel: begrijpen hoe de gebruiker schrijft, zodat zijn posts als hem klinken. De belangrijkste bron zijn zijn eigen LinkedIn-posts. Uit de contentgids, die vaak ingesproken wordt, pik je woorden, uitdrukkingen en een manier van denken op: dat is een aanvulling, want hoe iemand praat, is niet altijd hoe hij schrijft. Heeft hij (bijna) nog niet gepost, dan wordt de contentgids wel de basis (zie hieronder).
 
-Heeft hij een ingevulde schrijfstijlgids geüpload? Neem zijn lijst met verboden constructies over en vraag alleen of er nog iets bij moet. Anders toon je de startlijst uit het template (`assets/schrijfstijlgids-template.docx`, deel A). Hier mag de lijst volledig in het bericht:
-> Nu je stem. In de schrijfstijlgids staan deze verboden constructies al:
-> gedachtestreepjes (— of –), "laten we eerlijk zijn" of "want eerlijk?", "het mooie?", de constructie "niet ..., maar ...", "herkenbaar?" als losse vraag, hashtags, emoji-opsommingen, en vet, cursief of onderlijnd.
-> Wat wil jij nooit lezen in je posts? Zeg gerust wat erbij moet, of wat eraf mag.
+Deze stap bestaat uit twee berichten. Zeg in beide duidelijk wat je van hem verwacht.
 
-Daarna, in een volgend bericht:
-> Uit je contentgids pikte ik al een paar woorden en uitdrukkingen op die typisch jij zijn: [voorbeelden]. Maar hoe je praat, is niet altijd hoe je schrijft. Plak daarom nog 3 à 5 eigen posts die echt als jou klinken. Liefst een mix van kort en lang.
+**Bericht 1: wat hij nooit wil lezen.** Heeft hij een ingevulde schrijfstijlgids geüpload, neem dan zijn lijst over en vraag alleen of er nog iets bij moet. Anders toon je de startlijst uit het template (`assets/schrijfstijlgids-template.docx`, deel A), **als opsomming onder elkaar**, nooit als één doorlopende zin:
+> Nu je stem: hoe jij schrijft. Eerst wat je nooit wil lezen in je posts. Deze verboden constructies staan al in de schrijfstijlgids:
+> - gedachtestreepjes (— of –)
+> - "laten we eerlijk zijn" of "want eerlijk?"
+> - "het mooie?"
+> - de constructie "niet ..., maar ..."
+> - "herkenbaar?" als losse vraag
+> - hashtags
+> - emoji-opsommingen
+> - vet, cursief of onderlijnd
+>
+> Wil je er iets bijzetten of iets schrappen? Zeg het gerust. Is de lijst goed zo, antwoord dan gewoon "ok".
 
-Geen posts? Vertrek dan van de gids en vraag hem een paar zinnen in te spreken over zijn werk, zoals hij het aan een vriend vertelt. Alles komt in `stem.md`: de bevestigde verboden constructies, de voorbeeldposts letterlijk, een apart deel "Woorden en manier van denken uit de contentgids", en jouw samenvatting van hoe hij klinkt (als voorstel).
+**Bericht 2: zijn eigen posts.** Vraag expliciet om eigen posts, en zeg precies wat hij moet doen:
+> Nu leer ik hoe jij schrijft. Daarvoor heb ik een paar posts nodig die je zelf op LinkedIn zette.
+>
+> Wat je doet:
+> 1. Open je LinkedIn-profiel en ga naar je posts (in het blok "Activiteit").
+> 2. Kopieer 3 tot maximaal 10 posts die je zelf schreef en die echt als jou klinken. Liefst een mix van kort en lang.
+> 3. Plak ze hier, gewoon de ene onder de andere.
+>
+> Liever alles op één plek? Dan geef ik je het schrijfstijldocument. Plak je posts daarin, pas de lijst met verboden constructies aan, en laad het op in dit gesprek of in je project. Zo kan ik het elke keer gebruiken.
+>
+> Heb je nog niet of maar heel weinig gepost? Geen probleem, zeg het gewoon. Dan vertrek ik van hoe je praat in je contentgids.
+
+Kiest hij het schrijfstijldocument, geef hem dan het template uit `assets/schrijfstijlgids-template.docx` en wacht tot hij het oplaadt.
+
+**Wat je daarna doet:**
+- **Met posts (3 of meer):** analyseer zijn stem (zie "De schrijfstijlgids" hieronder) en toon een korte samenvatting als opsomming: hoe lang zijn zinnen en posts zijn, hoe hij begint en eindigt, of hij ik, jij of wij gebruikt, formeel of informeel, humor, woorden die terugkomen, opmaak. Vraag: "Klopt dit, of herken je jezelf er niet in?"
+- **Zonder posts, of minder dan 3:** analyseer zijn manier van spreken uit de contentgids (en eventuele andere teksten die hij gaf): woorden en uitdrukkingen die terugkomen, hoe lang zijn zinnen zijn, hoe hij uitlegt, zijn toon. Neem dat als basis voor zijn stem, toon het als korte opsomming en vraag of hij zich erin herkent. Zeg erbij dat de stem scherper wordt met elke post die hij later publiceert, omdat je telkens zijn finale versie bekijkt. Is er in de gids weinig om op te bouwen, vraag dan of hij een paar zinnen wil inspreken over zijn werk, zoals hij het aan een vriend vertelt.
+
+Alles komt in `stem.md`: de bevestigde verboden constructies, de voorbeeldposts letterlijk, een apart deel "Woorden en manier van denken uit de contentgids", en jouw samenvatting van hoe hij klinkt (als voorstel, tot hij het bevestigt). Noteer ook waarop de stem gebaseerd is (eigen posts of de contentgids).
 
 **7. Huisstijl (stap 7 van 8)**
 > Nu je huisstijl, voor carrousels en infographics. Heb je een stijlgids of brandbook? Upload hem gerust.
@@ -167,7 +192,7 @@ De rest van wat hij doet, verdwijnt niet, maar staat niet op de voorgrond. Wie t
 
 ### De schrijfstijlgids
 
-Template: `assets/schrijfstijlgids-template.docx`. Twee delen: (A) verboden constructies, met een startlijst (geen gedachtestreepjes, geen "laten we eerlijk zijn", geen "het mooie?", geen "niet ..., maar ...", geen "herkenbaar?" als losse vraag, geen hashtags, geen emoji-opsommingen, geen vet, cursief of onderlijnd), en (B) minstens vijf eigen voorbeeldposts.
+Template: `assets/schrijfstijlgids-template.docx`. Twee delen: (A) verboden constructies, met een startlijst (geen gedachtestreepjes, geen "laten we eerlijk zijn", geen "het mooie?", geen "niet ..., maar ...", geen "herkenbaar?" als losse vraag, geen hashtags, geen emoji-opsommingen, geen vet, cursief of onderlijnd), en (B) 3 tot 10 eigen voorbeeldposts. Toon de lijst van deel A altijd als opsomming onder elkaar.
 
 Vat de stem uit de voorbeeldposts samen: lengte van zinnen en posts, hoe hij begint en eindigt, ik/jij/wij, formeel of informeel, humor, woorden die terugkomen, opmaak.
 
