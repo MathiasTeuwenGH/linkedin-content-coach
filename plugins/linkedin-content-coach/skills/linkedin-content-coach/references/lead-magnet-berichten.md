@@ -10,6 +10,8 @@ Kijk eerst in `leadmagnets.md`.
 - Staat er een lead magnet in: "Welke lead magnet wil je aanbieden? Ik zie in je brein: [naam 1], [naam 2]. Of is het een andere?"
 - Staat er niets in: "Welke lead magnet of gratis waarde wil je aanbieden? Zeg in een paar woorden wat het is en wat iemand krijgt." Heeft hij er nog geen, stel dan voor om eerst keuze 11 te doen.
 
+Kijk daarna in `prospects.md`. Staat er een lijst uit keuze 10, vraag dan: "Zijn de berichten voor de lijst die we maakten? Dan gebruik ik per persoon het signaal als aanleiding." Heeft hij nog geen lijst van mensen, zeg dan in één zin dat keuze 10 die kan maken, en ga gewoon verder.
+
 ## Eerst halen, dan vragen
 
 Neem over uit het brein wat er al is: het aanbod en het resultaat voor een klant (`profiel.md`), de doelgroep en hun grootste probleem in hun eigen woorden (`analyse.md`, `klantentaal.md`), het bewijs (`bewijsbank.md`), de taal en de stem (`stem.md`). Vat dat in een paar regels samen.
@@ -17,7 +19,7 @@ Neem over uit het brein wat er al is: het aanbod en het resultaat voor een klant
 Stel daarna de vragen die ontbreken, **één per bericht**, in deze volgorde. Sla over wat al bekend is.
 1. Via welk kanaal wil je ze bereiken: LinkedIn, e-mail of WhatsApp? Meerdere mag.
 2. Hoe goed kennen ze je: koud (kennen je niet), lauw (al eens van je gehoord, connectie op LinkedIn, ontmoet op een event), warm (vroegere klant, kennis, doorverwezen) of gemengd?
-3. Waarom contacteer je hen nu? Bv. een nieuwe functie, een post die ze schreven, een event, een aanbeveling, een verandering in hun bedrijf. (Optioneel, maar dit maakt het grootste verschil.)
+3. Waarom contacteer je hen nu? Bv. een nieuwe functie, een post die ze schreven, een event, een aanbeveling, een verandering in hun bedrijf. (Optioneel, maar dit maakt het grootste verschil. Sla over als de signalen uit keuze 10 er al zijn.)
 4. In welke taal: Nederlands (België), Nederlands (Nederland), Engels of Frans? (Enkel als het niet in het brein staat.)
 5. Welke toon: zakelijk, toegankelijk, uitdagend, warm en persoonlijk, met een vleugje humor? (Optioneel; anders de stem uit het brein.)
 
@@ -65,7 +67,9 @@ Sluit af met een kort testplan in gewone taal:
 
 Bewaar de gekozen berichten en later de cijfers (verstuurd, antwoorden, ja, gesprekken) in `leadmagnets.md`.
 
-Vraag tot slot of hij nog iets wil: 5 extra varianten van zijn favoriete bericht, de lead magnet zelf uitwerken (keuze 11), of advertenties om hem breder te promoten (keuze 13).
+**Komt hij van keuze 10?** Schrijf dan ook per persoon in de lijst een eigen eerste zin: twee zinnen, eerst het signaal (met wat je vond), dan één vraag die past bij zijn aanbod, zonder verkooppraat. Zet die in een tabel (persoon | bedrijf | signaal | eerste zin), zodat hij ze in het gekozen bericht kan plakken. Bewaar de status per persoon in `prospects.md`.
+
+Vraag tot slot of hij nog iets wil: 5 extra varianten van zijn favoriete bericht, een (nieuwe) lijst van mensen (keuze 10), de lead magnet zelf uitwerken (keuze 11), of advertenties om hem breder te promoten (keuze 13).
 
 ## Kanaalregels
 

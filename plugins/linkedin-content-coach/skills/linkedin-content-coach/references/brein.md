@@ -24,6 +24,7 @@ brein/
   posts.md          elke gepubliceerde post, met datum en resultaten
   planning.md       de contentplanning: wat gepland is, per week
   leadmagnets.md    ideeën voor gratis waarde en lead magnets, met status en resultaten
+  prospects.md      het patroon van de beste klanten en de lijsten van bedrijven en mensen, met signalen en status
 ```
 
 ## Waar het brein staat
@@ -199,6 +200,22 @@ Status: [bevestigd / voorstel]   Bron: [stijlgids / website / gebruiker]
 
 ## Advertenties
 (per lead magnet: het kanaal, de gekozen concepten, de cijfers: CTR, inschrijvingen, kost per lead, en welk concept won)
+```
+
+### prospects.md
+
+```
+# Mensen om de lead magnet aan voor te stellen
+
+## Patroon van de beste klanten
+(de gekozen klanten; wat je kan opzoeken: sector, grootte, regio, fase, soort klanten; waarom ze kochten: probleem, moment, aanleiding, rol van wie het intern trok)
+
+## Lijsten
+| Datum | Bedrijf | Website | Groep (A, B, C) | Persoon | Functie | Mailadres (bron of gok) | Signaal | Bron | Status (nieuw, gecontacteerd, geantwoord, gesprek, geen interesse) |
+|---|---|---|---|---|---|---|---|---|---|
+
+## Wat we leerden
+(na elke ronde: welke kenmerken echt telden, hoe het patroon aangescherpt werd)
 ```
 
 Het sjabloon voor `profiel.md` staat in `kennismaking.md` ("Het bedrijfsprofiel").

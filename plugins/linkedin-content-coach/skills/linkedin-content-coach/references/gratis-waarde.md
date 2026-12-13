@@ -32,7 +32,7 @@ Vat in een paar regels samen wat je overneemt. Stel daarna de vragen die nog ont
 
 ## Optie 1: 10 ideeën voor gratis waarde
 
-**Eerst vragen wat bij hem past** (één bericht, wacht op het antwoord):
+**Eerst vragen wat bij hem past** (één bericht, wacht op het antwoord). Zei hij al wat hij wil (bv. "alleen online tools"), sla deze vraag dan over:
 > Voor ik ideeën maak: wat past bij jou?
 > 1. Sta je graag voor een groep (een ontbijt, workshop of webinar)?
 > 2. Voer je liever een-op-een gesprekken (een gratis scan of feedback)?
@@ -91,7 +91,7 @@ Bewaar de 10 ideeën en de keuze in `leadmagnets.md`.
 
 ## Snel of grondig?
 
-Zodra het idee vastligt (een eigen idee of een gekozen idee uit optie 1), vraag:
+Zodra het idee vastligt (een eigen idee of een gekozen idee uit optie 1), vraag het volgende. Zei hij al "snel" of "grondig" (bv. "de snelle route"), vraag het dan niet en volg die route:
 
 > Wil je meteen een eerste versie (snel), of het stap voor stap samen uitwerken (grondig)?
 > - **Snel:** ik stel hooguit 2 vragen en je krijgt meteen iets om te bouwen. Daarna sturen we samen bij. Handig in een workshop of als je snel wil testen.
@@ -219,4 +219,4 @@ Voor een eerste versie volstaat 1 of 2. Na het online zetten: test nog één kee
 
 Bewaar in `leadmagnets.md`: het idee, wat in elke stap gekozen werd, de open punten, de status (idee, prototype, uitgewerkt, gebouwd, live) en later de resultaten (inschrijvingen, gesprekken).
 
-Bied daarna aan om de lead magnet te lanceren: met een LinkedIn-post (keuze 1, soort post: promo) met persoonlijke berichten via LinkedIn, e-mail of WhatsApp (keuze 12), of met advertenties (keuze 13).
+Bied daarna aan om de lead magnet bij de juiste mensen te brengen: eerst een lijst van mensen die lijken op zijn beste klanten (keuze 10), dan persoonlijke berichten via LinkedIn, e-mail of WhatsApp (keuze 12). Of breder: met een LinkedIn-post (keuze 1, soort post: promo) of advertenties (keuze 13).
