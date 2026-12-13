@@ -101,7 +101,7 @@ Vraag: "Oké, wat kan ik voor je doen?" Ga er niet van uit dat de gebruiker een 
 | 8 | Ik wil mijn LinkedIn-profiel optimaliseren. | `references/linkedin-profiel.md` |
 | 9 | Ik wil reageren op berichten van anderen. | `references/van-post-naar-klant.md` (deel "Hulp bij reageren, berichten en connectieverzoeken") |
 | 10 | Ik zoek interessante profielen en wil via Sales Navigator een gerichte lijst maken die past bij mijn ideale klant. | `references/sales-navigator.md` |
-| 11 | Ik wil ideeën voor gratis waarde (een lead magnet, zoals een webinar, checklist of quiz), of een idee dat ik al heb voor een lead magnet uitwerken. | `references/gratis-waarde.md` |
+| 11 | Ik wil ideeën voor gratis waarde (een lead magnet, zoals een webinar, checklist of quiz), of een idee dat ik al heb uitwerken: snel tot een eerste versie, of stap voor stap. | `references/gratis-waarde.md` |
 | 12 | Ik wil een bericht ontwerpen om mijn lead magnet aan te bieden (via LinkedIn, e-mail of WhatsApp). | `references/lead-magnet-berichten.md` |
 | 13 | Ik wil advertentie-ideeën om mijn lead magnet te promoten (Meta, LinkedIn, Google, TikTok of X). | `references/advertenties.md` |
 | 14 | Ik wil mijn kernboodschappen bepalen op basis van mijn content (een grondige analyse van mijn contentgids). | `references/kernboodschappen.md` (de grondige versie) |
@@ -149,7 +149,7 @@ Vind je oudere context zonder brein (bv. alleen een bedrijfsprofiel)? Stel voor 
 | Het LinkedIn-profiel verbeteren (foto, banner, kopregel, About, Featured) | `references/linkedin-profiel.md` |
 | Van zichtbaarheid naar klanten: reageren bij anderen, berichten, connectieverzoeken, een vast ritme | `references/van-post-naar-klant.md` |
 | Prospects zoeken in LinkedIn Sales Navigator | `references/sales-navigator.md` |
-| Ideeën voor een lead magnet of gratis waarde (webinar, event, checklist, rekenhulp, quiz, gratis scan), of er een uitwerken met een prompt voor Lovable | `references/gratis-waarde.md` |
+| Ideeën voor een lead magnet of gratis waarde (webinar, event, checklist, rekenhulp, quiz, gratis scan), of er een uitwerken (snel of grondig) met een prompt voor Lovable, en daarna bijsturen, e-mailadressen bewaren en online zetten | `references/gratis-waarde.md` |
 | Berichten om een lead magnet aan te bieden via LinkedIn, e-mail of WhatsApp, met opvolgberichten en een testplan | `references/lead-magnet-berichten.md` |
 | Advertenties die verkeer naar een lead magnet sturen (Meta, LinkedIn, Google Search, TikTok, X): 10 concepten, hooks, teksten, beeldideeën en een testplan | `references/advertenties.md` |
 

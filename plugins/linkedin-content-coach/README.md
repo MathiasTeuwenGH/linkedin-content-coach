@@ -19,7 +19,7 @@ Een skill voor je AI-assistent (Claude, ChatGPT en andere systemen die skills on
 - Je LinkedIn-profiel nalopen: foto, banner, kopregel, About, Featured
 - De stap van zichtbaarheid naar gesprekken en klanten
 - Prospects zoeken in LinkedIn Sales Navigator
-- Ideeën voor gratis waarde of een lead magnet (snel, persoonlijk, live, digitaal of samen met een partner) en die volledig uitwerken: van een webinar of ontbijtsessie tot een rekenhulp of quiz, met een kant-en-klare prompt voor Lovable
+- Ideeën voor gratis waarde of een lead magnet (snel, persoonlijk, live, digitaal of samen met een partner) en die uitwerken, snel tot een eerste versie of stap voor stap: van een webinar of ontbijtsessie tot een rekenhulp of quiz, met per idee de complexiteit, de waarde en de kwaliteit van de leads, een kant-en-klare prompt voor Lovable, en hulp bij bijsturen, het bewaren van de e-mailadressen en online zetten
 - Persoonlijke berichten om je lead magnet aan te bieden via LinkedIn, e-mail of WhatsApp, vanuit vijf invalshoeken, met opvolgberichten en een eenvoudig testplan
 - Advertenties die verkeer naar je lead magnet sturen (Meta, LinkedIn, Google Search, TikTok of X): 10 concepten vanuit tien invalshoeken, met hooks, teksten, beeldideeën en een testplan
 

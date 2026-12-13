@@ -185,11 +185,11 @@ Status: [bevestigd / voorstel]   Bron: [stijlgids / website / gebruiker]
 
 ```
 # Gratis waarde en lead magnets
-| Datum | Naam | Groep en vorm | Status (idee, gekozen, uitgewerkt, gebouwd, live) | Link | Resultaten (inschrijvingen, gesprekken) |
-|---|---|---|---|---|---|
+| Datum | Naam | Groep en vorm | Complexiteit, waarde, leadkwaliteit | Status (idee, gekozen, prototype, uitgewerkt, gebouwd, live) | Link | Resultaten (inschrijvingen, gesprekken) |
+|---|---|---|---|---|---|---|
 
 ## Concepten
-(per lead magnet: wat in elke stap gekozen werd, en later de prompts en gebouwde stukken)
+(per lead magnet: snel of grondig, wat in elke stap gekozen werd, de prompts voor Lovable met de aannames, de bijsturingen, waar de e-mailadressen terechtkomen en het online adres)
 
 ## Open punten
 (per lead magnet: wat nog te bepalen is, bv. datum, gastspreker, toestemming van een klant)
