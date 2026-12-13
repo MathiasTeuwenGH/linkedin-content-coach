@@ -6,7 +6,7 @@ Gratis waarde is iets nuttigs dat de gebruiker gratis aanbiedt aan zijn ideale k
 
 > Heb je zelf al een idee voor een lead magnet dat je wil uitwerken? Of wil je dat ik ideeën voor je voorstel?
 
-Heeft hij een idee: ga naar optie 2. Wil hij voorstellen: ga naar optie 1.
+Heeft hij een idee: ga naar "Snel of grondig?". Wil hij voorstellen: ga naar optie 1.
 
 ## Eerst halen, dan vragen
 
@@ -14,7 +14,7 @@ Kijk eerst in het brein: `profiel.md` (aanbod), `analyse.md` (ideale klant, pers
 
 Vat in een paar regels samen wat je overneemt. Stel daarna de vragen die nog ontbreken **één per bericht**, in de volgorde hieronder, en wacht telkens op het antwoord. Nooit een lijst van vragen tegelijk: dat schrikt af. Sla over wat al in het brein of in een vorig antwoord staat. Optionele vragen stel je pas bij de stap waar ze nodig zijn (bv. de datum bij "praktisch", het bewijs bij de inschrijfpagina), en de gebruiker mag ze overslaan. Is een antwoord vaag, stel dan één verduidelijkende vraag.
 
-**Ronde 1: de lead magnet** (enkel bij optie 2, of na de keuze van een idee bij optie 1)
+**Ronde 1: de lead magnet** (enkel bij de grondige route; bij de snelle route stel je hooguit de 2 vragen die daar staan)
 1. Wat voor lead magnet is het? (webinar, event of workshop, calculator of tool, checklist of template, gids of e-book, quiz of scan, gratis gesprek of audit, actie, mini-cursus, iets anders)
 2. Wat is de naam of titel?
 3. Wat krijgt iemand concreet, in 1 tot 3 zinnen?
@@ -36,12 +36,14 @@ Vat in een paar regels samen wat je overneemt. Stel daarna de vragen die nog ont
 > Voor ik ideeën maak: wat past bij jou?
 > 1. Sta je graag voor een groep (een ontbijt, workshop of webinar)?
 > 2. Voer je liever een-op-een gesprekken (een gratis scan of feedback)?
-> 3. Maak je liever iets wat zonder jou werkt (een online tool of iets om te downloaden)?
+> 3. Maak je liever iets wat zonder jou werkt (een online tool of iets om te downloaden)? Wil je enkel online tools, zeg dan "alleen online tools".
 > 4. Ken je partners of klanten met dezelfde doelgroep, met wie je iets samen kan doen?
 > 5. Hoeveel tijd wil je er per maand in steken? (optioneel)
 > Je mag er meerdere kiezen, of zeggen wat je zeker niet wil.
 
-Maak daarna 10 ideeën: minstens 1 uit elke groep, de rest volgens zijn voorkeur. Zegt hij niets, verdeel dan evenwichtig (2 per groep). De groepen:
+Maak daarna 10 ideeën: minstens 1 uit elke groep, de rest volgens zijn voorkeur. Zegt hij niets, verdeel dan evenwichtig (2 per groep).
+
+**Alleen online tools.** Vraagt de gebruiker uitdrukkelijk enkel online tools (bv. "alleen online tools", "iets interactiefs", "iets voor Lovable"), haal dan alle 10 ideeën uit groep 4, verspreid over de families rekenen, testen, maken op maat en kiezen (hooguit 3 per familie, geen gidsen of e-books). Zeg in één zin dat live of persoonlijke vormen later ook kunnen. De groepen:
 1. **Snel:** iets wat de gebruiker in minder dan een uur maakt, zoals een checklist, korte video of template.
 2. **Persoonlijk:** een-op-een, zoals een gratis scan, audit of feedback op iets van de klant.
 3. **Live of fysiek:** samen in een ruimte of online, zoals een workshop, rondetafel, ontbijtsessie, webinar of bedrijfsbezoek.
@@ -62,28 +64,54 @@ Interactieve tools zijn één groep van de vijf, niet de standaard.
 **Per idee:**
 - **Naam:** kort, specifiek en met het voordeel erin, zoals je hem in een bericht zou zeggen. Nooit algemeen ("Gratis checklist", "Gratis rekenhulp").
 - **Vorm:** bv. "ontbijtsessie", "scorekaart", "template om te downloaden". Varieer de vormen; geef nooit 8 keer dezelfde.
-- **Groep, inspanning en voor wie:** de groep (snel, persoonlijk, live, digitaal, samen), de inspanning voor de gebruiker (laag, midden of hoog, en waarmee: Claude, Lovable, een ruimte, een partner) en voor wie het best werkt (koud: kent je nog niet; lauw: al eens van je gehoord, connectie, ontmoet op een event; warm: vroegere klant, kennis, doorverwezen).
+- **Groep en voor wie:** de groep (snel, persoonlijk, live, digitaal, samen) en voor wie het best werkt (koud: kent je nog niet; lauw: al eens van je gehoord, connectie, ontmoet op een event; warm: vroegere klant, kennis, doorverwezen).
+- **Complexiteit, waarde en leadkwaliteit:** drie labels, elk laag, midden of hoog. *Complexiteit:* hoeveel tijd en moeite het de gebruiker kost, en waarmee (Claude, Lovable, een ruimte, een partner). *Waarde:* hoeveel de ideale klant eraan heeft. *Leadkwaliteit:* hoe sterk wie zich inschrijft echt wil veranderen en dus een goed gesprek kan worden. Richtwaarden, aan te passen aan het idee: gids, e-book of nieuwsbrief laag, laag, laag; checklist, template of playbook laag, midden, midden; quiz, zelfanalyse of vergelijking met vakgenoten midden, midden, midden; rekenhulp (wat kost het probleem, wat levert het op) laag tot hoog, midden, hoog; marktrapport met eigen cijfers hoog, hoog, midden; webinar of live event midden tot hoog, midden tot hoog, midden.
 - **Wat het doet:** in één zin, hoe het werkt.
 - **Waarom het werkt:** in één zin, de drijfveer (nieuwsgierigheid, zich vergelijken, angst om iets te missen, meteen resultaat, iets persoonlijks, erbij horen).
 - **Het aha-moment:** wat ze aan het einde krijgen of beseffen, waardoor ze graag hun e-mailadres gaven. Mik op ideeën waar het resultaat zo waardevol is dat ze het gevoel hebben meer te krijgen dan ze gaven.
 - **De brug:** waarom iemand die dit gebruikt logisch interesse krijgt in het betaalde aanbod.
 
 **Toets elk idee:**
-1. Zou de ideale klant ervoor stoppen met scrollen, of ernaar zoeken?
-2. Krijgt hij snel een concreet resultaat dat over hem gaat? (Bij digitale vormen: binnen een paar minuten.)
-3. Wil hij het resultaat bewaren, tonen of er meteen mee aan de slag?
-4. Leidt het vanzelf naar het betaalde aanbod, zonder verkooppraat?
-5. Kan de gebruiker het zelf maken met wat hij heeft, binnen een redelijke tijd?
+1. Is het gemaakt voor één ideale klant, lost het één klein en concreet probleem op, en herkent hij er zijn eigen situatie in? Het succes zit daarin, niet in de vorm.
+2. Zou de ideale klant ervoor stoppen met scrollen, of ernaar zoeken?
+3. Krijgt hij snel een concreet resultaat dat over hem gaat? (Bij digitale vormen: binnen een paar minuten.)
+4. Wil hij het resultaat bewaren, tonen of er meteen mee aan de slag?
+5. Leidt het vanzelf naar het betaalde aanbod, zonder verkooppraat?
+6. Kan de gebruiker het zelf maken met wat hij heeft, binnen een redelijke tijd?
 Een idee dat niet slaagt, komt niet in de lijst.
 
-**Volgorde:** rangschik van meest naar minst kansrijk. Weeg mee wat bij de ideale klant past (iemand die vakgenoten vertrouwt en voorzichtig koopt, kiest sneller voor een kleine ontbijtsessie dan voor een online test) en hoeveel moeite het kost (een sterk idee dat deze week klaar kan zijn, staat hoger dan een prachtig idee dat maanden vraagt). Live, persoonlijke en digitale vormen tellen even zwaar. Zeg erbij dat de volgorde een inschatting is, geen meting.
+**Volgorde:** rangschik van meest naar minst kansrijk. Weeg mee wat bij de ideale klant past (iemand die vakgenoten vertrouwt en voorzichtig koopt, kiest sneller voor een kleine ontbijtsessie dan voor een online test) en hoeveel moeite het kost (een sterk idee dat deze week klaar kan zijn, staat hoger dan een prachtig idee dat maanden vraagt). Een hoge leadkwaliteit weegt zwaarder dan veel inschrijvingen. Live, persoonlijke en digitale vormen tellen even zwaar. Zeg erbij dat de volgorde een inschatting is, geen meting.
 
 **Zo toon je het:**
-- Kan de AI-assistent een visuele pagina maken (bv. een artifact in Claude of een canvas in ChatGPT)? Toon de 10 ideeën dan als overzichtelijke pagina in de huisstijl van de gebruiker (`huisstijl.md`): gerangschikt, met de top 3 als grote kaarten bovenaan, de andere 7 kleiner eronder. Per idee de naam, de vorm en de groep, inspanning en voor wie als labels, en de vier zinnen (wat het doet, waarom het werkt, het aha-moment, de brug). Markeer wat al bestaat. Sluit de pagina af met waarom de top 3 het sterkst is voor dit bedrijf, en de toetsen.
-- Kan dat niet: een overzicht in één tabel (# | Naam | Vorm | Groep | Inspanning | Voor wie), daarna per idee een kort blok, en de top 3 met uitleg.
-- Zet in het gesprek zelf enkel een korte zin met de top 3, en vraag: "Welk idee wil je uitwerken?" Ga dan naar optie 2.
+- Kan de AI-assistent een visuele pagina maken (bv. een artifact in Claude of een canvas in ChatGPT)? Toon de 10 ideeën dan als overzichtelijke pagina in de huisstijl van de gebruiker (`huisstijl.md`): gerangschikt, met de top 3 als grote kaarten bovenaan, de andere 7 kleiner eronder. Per idee de naam, de vorm en als labels de groep, voor wie, complexiteit, waarde en leadkwaliteit, en de vier zinnen (wat het doet, waarom het werkt, het aha-moment, de brug). Markeer wat al bestaat. Sluit de pagina af met waarom de top 3 het sterkst is voor dit bedrijf, en de toetsen.
+- Kan dat niet: een overzicht in één tabel (# | Naam | Vorm | Groep | Complexiteit | Waarde | Leadkwaliteit | Voor wie), daarna per idee een kort blok, en de top 3 met uitleg.
+- Zet in het gesprek zelf enkel een korte zin met de top 3, en vraag: "Welk idee wil je uitwerken?" Ga dan naar "Snel of grondig?".
 
 Bewaar de 10 ideeën en de keuze in `leadmagnets.md`.
+
+## Snel of grondig?
+
+Zodra het idee vastligt (een eigen idee of een gekozen idee uit optie 1), vraag:
+
+> Wil je meteen een eerste versie (snel), of het stap voor stap samen uitwerken (grondig)?
+> - **Snel:** ik stel hooguit 2 vragen en je krijgt meteen iets om te bouwen. Daarna sturen we samen bij. Handig in een workshop of als je snel wil testen.
+> - **Grondig:** we leggen eerst alles vast (doel, inhoud, e-mail, uitzicht), één stap per bericht, en bouwen daarna.
+
+Kiest hij grondig: ga naar optie 2. Kiest hij snel: volg de snelle route.
+
+### De snelle route
+
+1. **Haal alles uit het brein** (aanbod, ideale klant, pijn, klantentaal, bewijs, huisstijl) en vat in 2 à 3 regels samen wat je overneemt.
+2. **Stel hooguit 2 vragen,** één per bericht, en enkel als het antwoord echt nog ontbreekt:
+   - Wat moet iemand na 2 à 3 minuten weten of hebben? (het resultaat en het aha-moment)
+   - Wat krijgt hij meteen, en wat pas na het achterlaten van zijn e-mailadres?
+   Staat het al in het brein of in het gekozen idee, sla de vraag over.
+3. **Maak meteen de eerste versie.**
+   - *Online tool of inschrijfpagina:* schrijf één volledige prompt voor Lovable volgens de checklist hieronder (bij "Van plan naar bouwen"). Wat niet vastligt, vul je logisch in en zet je onderaan de prompt onder "Aannames", zodat de gebruiker ziet wat hij nog kan veranderen. Cijfers, namen en datums verzin je niet: die komen tussen [haakjes].
+   - *Inhoud (checklist, template, gids):* maak het stuk zelf, in de huisstijl.
+   - *Live of persoonlijk (webinar, event, gratis scan):* maak de titel, de belofte, een kort programma en de tekst voor de inschrijfpagina; de inschrijfpagina zelf gaat via een prompt voor Lovable.
+4. **Zeg wat hij nu doet:** "Plak deze prompt in Lovable (of in een gelijkaardige tool) en kijk wat eruit komt. Kom daarna terug met wat je ziet of wat anders moet." Ga dan verder met "Na het bouwen".
+5. Bewaar het idee, de prompt, de aannames en de status (prototype) in `leadmagnets.md`. Wil hij het later toch grondig uitwerken, dan kan dat altijd via optie 2.
 
 ## Optie 2: de lead magnet uitwerken, stap per stap
 
@@ -150,7 +178,7 @@ Pas als alle stappen doorlopen zijn:
    - *Lovable:* schrijf een gedetailleerde prompt die hij in Lovable plakt, op basis van wat hij koos (zie de checklist hieronder). Toon ze en vraag of ze klopt.
    - *Claude (of de AI-assistent van de gebruiker):* maak het stuk zelf (de template, de gids, de slides, de mails, de thumbnail), in de huisstijl. Kan de AI-assistent iets niet maken (bv. een afbeelding), schrijf dan een prompt voor een tool die het wel kan. Visuals gaan door `visuele-controle.md`.
    Laat elk stuk goedkeuren voor je aan het volgende begint.
-5. **Testen.** Laat hem een online tool of inschrijfpagina zelf invullen: lukt het binnen 3 minuten, is het resultaat bruikbaar, werkt het formulier, ziet het er goed uit op een gsm?
+5. **Testen.** Laat hem een online tool of inschrijfpagina zelf invullen: lukt het binnen 3 minuten, is het resultaat bruikbaar, werkt het formulier, ziet het er goed uit op een gsm? Ga daarna verder met "Na het bouwen".
 
 **Checklist voor de prompt voor Lovable** (voor een online tool en voor inschrijfpagina's, enkel wat past):
 - *Schermen:* een startscherm met titel en belofte, de vragen of invoer met een voortgangsbalk, een kort laadmoment (1 à 2 seconden), het e-mailformulier, het resultaatscherm of de bevestiging.
@@ -160,6 +188,24 @@ Pas als alle stappen doorlopen zijn:
 - *Ontwerp:* de huisstijl, veel witruimte, afgeronde hoeken, zachte schaduwen, duidelijke koppen, tekst van 16 à 18 pixels, rustige overgangen. Niet: een pagina vol kleurverloop, de standaard paarse "software-look", stockbeelden, veel emoji.
 - *Werkt overal:* op een gsm, met het toetsenbord, met voldoende contrast.
 - *Aannames:* wat niet vastligt, vult Lovable logisch in en noteert het kort.
+
+## Na het bouwen: bijsturen, beheren en online zetten
+
+Geldt voor de snelle en de grondige route, voor alles wat in Lovable gebouwd wordt. Doe de stappen één per bericht, en vraag telkens of hij klaar is voor de volgende.
+
+**1. Bijsturen.** De AI-assistent (Claude of een andere) is het brein, Lovable voert uit. Vraag wat hij ziet en wat anders moet; hij mag het in gewone woorden zeggen of een screenshot plakken. Geef kort je feedback (wat werkt, wat het resultaat sterker maakt, wat de klant zou missen) en schrijf daarna een korte, gerichte prompt voor Lovable: één aanpassing, of een paar die bij elkaar horen. Hou de lat hoog: maak iets waar de concurrentie te lui voor is. Kleine dingen (een woord, een kleur, een afbeelding) kan hij ook zelf aanpassen met de knop voor visuele aanpassingen in Lovable (Visual edits).
+Deed Lovable iets anders dan gevraagd, geef hem dan deze prompt om te plakken, en vul de haakjes samen in:
+> Dat ziet er niet goed uit. Wat ik verwachtte, was [...]. Wat er gebeurde, was [...], niet [...]. Keer de aanpassing terug en pas [...] aan op basis van mijn eerste vraag.
+
+**2. De e-mailadressen bewaren.** Vraagt de tool een e-mailadres, dan moet dat ergens terechtkomen. Vraag of hij een CRM of mailprogramma gebruikt (bv. HubSpot, Brevo, Mailchimp) om eraan te koppelen, of liever een eigen beheerpagina. Voor een beheerpagina, deze prompt:
+> Bewaar elke inzending (naam, e-mailadres, datum en de antwoorden) in een database. Maak een beheerpagina die enkel toegankelijk is na inloggen, met [jouw e-mailadres] als beheerder. Toon daar alle inzendingen, te filteren op datum, met een knop om ze te downloaden als CSV-bestand (te openen in Excel).
+Zeg erbij: Lovable stelt dan voor om een database aan te zetten; volg die stappen in Lovable. Test daarna met je eigen e-mailadres of de inzending binnenkomt. Vraag enkel de gegevens die nodig zijn, met een korte privacyzin.
+
+**3. Online zetten.** Tot nu toe staat alles in een voorbeeldweergave; anderen kunnen het nog niet gebruiken. Leg de drie manieren uit en laat hem kiezen:
+1. Publiceren op een gratis adres van Lovable: snel en gratis, maar minder professioneel.
+2. Een eigen domeinnaam (bv. scan.jouwbedrijf.be): koppel een domein dat je al hebt, of koop er een via Lovable.
+3. Via GitHub en Vercel: gratis tools, al heb je ook hier een domeinnaam nodig. Wat technischer, maar op lange termijn minder afhankelijk van Lovable.
+Voor een eerste versie volstaat 1 of 2. Na het online zetten: test nog één keer op een gsm, zet de status op "live" in `leadmagnets.md` en ga naar "Afronden".
 
 ## Regels
 
@@ -171,6 +217,6 @@ Pas als alle stappen doorlopen zijn:
 
 ## Afronden
 
-Bewaar in `leadmagnets.md`: het idee, wat in elke stap gekozen werd, de open punten, de status (idee, uitgewerkt, gebouwd, live) en later de resultaten (inschrijvingen, gesprekken).
+Bewaar in `leadmagnets.md`: het idee, wat in elke stap gekozen werd, de open punten, de status (idee, prototype, uitgewerkt, gebouwd, live) en later de resultaten (inschrijvingen, gesprekken).
 
 Bied daarna aan om de lead magnet te lanceren: met een LinkedIn-post (keuze 1, soort post: promo) met persoonlijke berichten via LinkedIn, e-mail of WhatsApp (keuze 12), of met advertenties (keuze 13).
