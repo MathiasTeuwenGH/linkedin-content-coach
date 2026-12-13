@@ -17,6 +17,8 @@ Zit de gebruiker in een workshop of heeft hij weinig tijd? Werk dan met 5 bedrij
 
 ## Stap 1: je beste klanten
 
+Staat er al een patroon of een gekozen groep met een probleem in `prospects.md` (bv. uit keuze 11)? Toon het dan in twee of drie regels en vraag: "Vertrekken we hiervan?" Vul enkel aan wat nog ontbreekt om bedrijven te zoeken (bv. grootte of regio), en ga meteen naar stap 3.
+
 Kijk in het brein (`bewijsbank.md`, `analyse.md`, `profiel.md`) welke klanten er al zijn, en stel er een paar voor. Vraag:
 
 > Welke 3 tot 10 klanten zou je morgen opnieuw binnenhalen? Denk aan klanten met goede resultaten, die klant blijven, en die je aanbod gebruiken op een manier die je kan herhalen.

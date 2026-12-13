@@ -6,7 +6,21 @@ Gratis waarde is iets nuttigs dat de gebruiker gratis aanbiedt aan zijn ideale k
 
 > Heb je zelf al een idee voor een lead magnet dat je wil uitwerken? Of wil je dat ik ideeën voor je voorstel?
 
-Heeft hij een idee: ga naar "Snel of grondig?". Wil hij voorstellen: ga naar optie 1.
+Leg daarna eerst vast voor wie het is (zie "Voor wie: één groep, één klein probleem"). Heeft hij een idee: ga dan naar "Snel of grondig?". Wil hij voorstellen: ga dan naar optie 1.
+
+## Voor wie: één groep, één klein probleem
+
+Een lead magnet werkt als hij gemaakt is voor één groep met één klein, concreet probleem. Leg dat vast voor je ideeën maakt of een idee uitwerkt, bij beide opties.
+
+Kijk in het brein: is er al een patroon van de beste klanten in `prospects.md` (bv. uit keuze 10), vertrek daarvan. Anders van `analyse.md`, `bewijsbank.md` en `klantentaal.md`. Stel in één bericht één groep en één probleem voor, in de woorden van de klant:
+
+> Voor wie bouwen we dit? Mijn voorstel: [groep, bv. zaakvoerders van kmo's met 10 tot 80 werknemers], met dit probleem: [klein probleem, in hun woorden]. Klopt dat, of kies je een andere groep of een ander probleem?
+
+- Zijn er meerdere ideale klanten, stel er dan hooguit 3 voor. Hij kiest er één.
+- Zei hij al voor wie (in dit gesprek), sla deze vraag over.
+- Staat er nog geen ideale klant in het brein, vraag dan: "Welke klant zou je morgen opnieuw binnenhalen, en waarom kocht hij?" en stel daarna de groep en het probleem voor.
+
+Bewaar de gekozen groep en het probleem in `prospects.md`, onder "Patroon van de beste klanten". Keuze 10 vertrekt daar later van om de juiste bedrijven en mensen te vinden. Ronde 2 hieronder vult enkel aan wat hier nog niet gezegd is.
 
 ## Eerst halen, dan vragen
 
