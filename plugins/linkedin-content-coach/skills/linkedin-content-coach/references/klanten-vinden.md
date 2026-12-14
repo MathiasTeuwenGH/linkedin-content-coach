@@ -1,8 +1,8 @@
-# Mensen vinden om je lead magnet aan voor te stellen (keuze 10)
+# Mensen vinden om je lead magnet aan voor te stellen (keuze 11)
 
 Doel: een korte lijst van bedrijven die lijken op de beste klanten van de gebruiker, met per bedrijf de juiste persoon, een mailadres en een reden om hen nu te contacteren. Die lijst gaat daarna naar keuze 12 (de berichten).
 
-Werk zoals bij keuze 11 en 12: één vraag per bericht, eerst halen wat er al is, nooit zelf invullen wat de gebruiker moet beslissen, en nooit opnieuw vragen wat hij al zei.
+Werk zoals bij keuze 10 en 12: één vraag per bericht, eerst halen wat er al is, nooit zelf invullen wat de gebruiker moet beslissen, en nooit opnieuw vragen wat hij al zei.
 
 ## Openingsvraag
 
@@ -17,7 +17,7 @@ Zit de gebruiker in een workshop of heeft hij weinig tijd? Werk dan met 5 bedrij
 
 ## Stap 1: je beste klanten
 
-Staat er al een patroon of een gekozen groep met een probleem in `prospects.md` (bv. uit keuze 11)? Toon het dan in twee of drie regels en vraag: "Vertrekken we hiervan?" Vul enkel aan wat nog ontbreekt om bedrijven te zoeken (bv. grootte of regio), en ga meteen naar stap 3.
+Staat er al een patroon of een gekozen groep met een probleem in `prospects.md` (bv. uit keuze 10)? Toon het dan in twee of drie regels en vraag: "Vertrekken we hiervan?" Vul enkel aan wat nog ontbreekt om bedrijven te zoeken (bv. grootte of regio), en ga meteen naar stap 3.
 
 Kijk in het brein (`bewijsbank.md`, `analyse.md`, `profiel.md`) welke klanten er al zijn, en stel er een paar voor. Vraag:
 

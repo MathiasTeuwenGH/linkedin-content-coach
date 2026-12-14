@@ -208,7 +208,7 @@ Status: [bevestigd / voorstel]   Bron: [stijlgids / website / gebruiker]
 # Mensen om de lead magnet aan voor te stellen
 
 ## Patroon van de beste klanten
-(de gekozen klanten; wat je kan opzoeken: sector, grootte, regio, fase, soort klanten; waarom ze kochten: probleem, moment, aanleiding, rol van wie het intern trok; de groep en het kleine probleem waarvoor de lead magnet gebouwd is, uit keuze 11)
+(de gekozen klanten; wat je kan opzoeken: sector, grootte, regio, fase, soort klanten; waarom ze kochten: probleem, moment, aanleiding, rol van wie het intern trok; de groep en het kleine probleem waarvoor de lead magnet gebouwd is, uit keuze 10)
 
 ## Lijsten
 | Datum | Bedrijf | Website | Groep (A, B, C) | Persoon | Functie | Mailadres (bron of gok) | Signaal | Bron | Status (nieuw, gecontacteerd, geantwoord, gesprek, geen interesse) |

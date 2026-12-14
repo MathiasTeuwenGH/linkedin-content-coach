@@ -84,7 +84,7 @@ Vaste regels voor de kennismaking:
 - **Eerst de materialen, dan pas de inhoud** (behalve bij de snelle start). Stel geen eigen vragen over de ideale klant (zoals "wie is de ondernemer die je post moet lezen?"), doe geen voorstel voor een doelgroep of positionering en schrijf geen post, zolang je niet om de contentgids gevraagd hebt en de gekoppelde tools niet bekeken hebt. Ook niet als je denkt dat je het antwoord al kent.
 - **Vraagt de gebruiker zelf om de kennismaking** (bv. "doe de kennismaking met mij", "ik wil starten")? Doorloop ze dan altijd, ook als er al context lijkt te zijn.
 - **Wat telt als context:** alleen een ingevulde contentgids of een brein over het eigen bedrijf van deze gebruiker. Wat je vindt in het geheugen van de assistent, in andere projecten, in documenten van een werkgever of van een ander bedrijf, telt niet. Noem het hoogstens in één zin en vraag of het over zijn eigen zaak gaat.
-- **Is er al een brein of een ingevulde contentgids van hem?** Zeg dan in één zin wat je gevonden hebt en welke tools gekoppeld zijn, en vraag: "Wil je de kennismaking toch doorlopen, of gaan we meteen aan de slag?" Kiest hij voor aan de slag, ga dan naar stap 3. Noemde hij in zijn eerste bericht al een keuze of een taak (bv. "ik kies 11")? Stel die vraag dan niet: zeg in één zin dat je zijn brein gevonden hebt en begin meteen met die keuze.
+- **Is er al een brein of een ingevulde contentgids van hem?** Zeg dan in één zin wat je gevonden hebt en welke tools gekoppeld zijn, en vraag: "Wil je de kennismaking toch doorlopen, of gaan we meteen aan de slag?" Kiest hij voor aan de slag, ga dan naar stap 3. Noemde hij in zijn eerste bericht al een keuze of een taak (bv. "ik kies 10")? Stel die vraag dan niet: zeg in één zin dat je zijn brein gevonden hebt en begin meteen met die keuze.
 
 ### Stap 3: laat de gebruiker kiezen
 
@@ -101,8 +101,8 @@ Vraag: "Oké, wat kan ik voor je doen?" Ga er niet van uit dat de gebruiker een 
 | 7 | Ik wil een bewegende infographic (GIF) bij mijn post. | `references/animaties.md` + `references/visuals.md` + `references/visuele-controle.md` |
 | 8 | Ik wil mijn LinkedIn-profiel optimaliseren. | `references/linkedin-profiel.md` |
 | 9 | Ik wil reageren op berichten van anderen. | `references/van-post-naar-klant.md` (deel "Hulp bij reageren, berichten en connectieverzoeken") |
-| 10 | Ik wil mensen vinden om mijn lead magnet aan voor te stellen: bedrijven die lijken op mijn beste klanten, met de juiste persoon en een reden om hen nu te contacteren (met of zonder Sales Navigator). | `references/klanten-vinden.md` + `references/sales-navigator.md` |
-| 11 | Ik wil ideeën voor gratis waarde (een lead magnet, zoals een webinar, checklist of quiz), of een idee dat ik al heb uitwerken: snel tot een eerste versie, of stap voor stap. | `references/gratis-waarde.md` |
+| 10 | Ik wil ideeën voor gratis waarde (een lead magnet, zoals een webinar, checklist of quiz), of een idee dat ik al heb uitwerken: snel tot een eerste versie, of stap voor stap. | `references/gratis-waarde.md` |
+| 11 | Ik wil mensen vinden om mijn lead magnet aan voor te stellen: bedrijven die lijken op mijn beste klanten, met de juiste persoon en een reden om hen nu te contacteren (met of zonder Sales Navigator). | `references/klanten-vinden.md` + `references/sales-navigator.md` |
 | 12 | Ik wil een bericht ontwerpen om mijn lead magnet aan te bieden (via LinkedIn, e-mail of WhatsApp). | `references/lead-magnet-berichten.md` |
 | 13 | Ik wil advertentie-ideeën om mijn lead magnet te promoten (Meta, LinkedIn, Google, TikTok of X). | `references/advertenties.md` |
 | 14 | Ik wil mijn kernboodschappen bepalen op basis van mijn content (een grondige analyse van mijn contentgids). | `references/kernboodschappen.md` (de grondige versie) |
