@@ -1,4 +1,4 @@
-# Gratis waarde: lead magnets bedenken en uitwerken (keuze 11)
+# Gratis waarde: lead magnets bedenken en uitwerken (keuze 10)
 
 Gratis waarde is iets nuttigs dat de gebruiker gratis aanbiedt aan zijn ideale klant, en dat logisch leidt naar zijn betaalde aanbod. Een lead magnet is gratis waarde in ruil voor een e-mailadres of een inschrijving. Dat kan een checklist of rekenhulp zijn, maar evengoed een ontbijtsessie, webinar, rondetafel of gratis scan. Leg dat één keer uit in gewone woorden.
 
@@ -12,7 +12,7 @@ Leg daarna eerst vast voor wie het is (zie "Voor wie: één groep, één klein p
 
 Een lead magnet werkt als hij gemaakt is voor één groep met één klein, concreet probleem. Leg dat vast voor je ideeën maakt of een idee uitwerkt, bij beide opties.
 
-Kijk in het brein: is er al een patroon van de beste klanten in `prospects.md` (bv. uit keuze 10), vertrek daarvan. Anders van `analyse.md`, `bewijsbank.md` en `klantentaal.md`. Stel in één bericht één groep en één probleem voor, in de woorden van de klant:
+Kijk in het brein: is er al een patroon van de beste klanten in `prospects.md` (bv. uit keuze 11), vertrek daarvan. Anders van `analyse.md`, `bewijsbank.md` en `klantentaal.md`. Stel in één bericht één groep en één probleem voor, in de woorden van de klant:
 
 > Voor wie bouwen we dit? Mijn voorstel: [groep, bv. zaakvoerders van kmo's met 10 tot 80 werknemers], met dit probleem: [klein probleem, in hun woorden]. Klopt dat, of kies je een andere groep of een ander probleem?
 
@@ -20,7 +20,7 @@ Kijk in het brein: is er al een patroon van de beste klanten in `prospects.md` (
 - Zei hij al voor wie (in dit gesprek), sla deze vraag over.
 - Staat er nog geen ideale klant in het brein, vraag dan: "Welke klant zou je morgen opnieuw binnenhalen, en waarom kocht hij?" en stel daarna de groep en het probleem voor.
 
-Bewaar de gekozen groep en het probleem in `prospects.md`, onder "Patroon van de beste klanten". Keuze 10 vertrekt daar later van om de juiste bedrijven en mensen te vinden. Ronde 2 hieronder vult enkel aan wat hier nog niet gezegd is.
+Bewaar de gekozen groep en het probleem in `prospects.md`, onder "Patroon van de beste klanten". Keuze 11 vertrekt daar later van om de juiste bedrijven en mensen te vinden. Ronde 2 hieronder vult enkel aan wat hier nog niet gezegd is.
 
 ## Eerst halen, dan vragen
 
@@ -233,4 +233,4 @@ Voor een eerste versie volstaat 1 of 2. Na het online zetten: test nog één kee
 
 Bewaar in `leadmagnets.md`: het idee, wat in elke stap gekozen werd, de open punten, de status (idee, prototype, uitgewerkt, gebouwd, live) en later de resultaten (inschrijvingen, gesprekken).
 
-Bied daarna aan om de lead magnet bij de juiste mensen te brengen: eerst een lijst van mensen die lijken op zijn beste klanten (keuze 10), dan persoonlijke berichten via LinkedIn, e-mail of WhatsApp (keuze 12). Of breder: met een LinkedIn-post (keuze 1, soort post: promo) of advertenties (keuze 13).
+Bied daarna aan om de lead magnet bij de juiste mensen te brengen: eerst een lijst van mensen die lijken op zijn beste klanten (keuze 11), dan persoonlijke berichten via LinkedIn, e-mail of WhatsApp (keuze 12). Of breder: met een LinkedIn-post (keuze 1, soort post: promo) of advertenties (keuze 13).
