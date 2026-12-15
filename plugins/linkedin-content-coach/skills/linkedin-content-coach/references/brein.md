@@ -186,14 +186,20 @@ Status: [bevestigd / voorstel]   Bron: [stijlgids / website / gebruiker]
 
 ```
 # Gratis waarde en lead magnets
-| Datum | Naam | Groep en vorm | Complexiteit, waarde, leadkwaliteit | Status (idee, gekozen, prototype, uitgewerkt, gebouwd, live) | Link | Resultaten (inschrijvingen, gesprekken) |
-|---|---|---|---|---|---|---|
+| Datum | Naam | Groep en vorm | Eenmalig of komt terug | Complexiteit, waarde, leadkwaliteit | Status (idee, gekozen, prototype, uitgewerkt, gebouwd, live) | Link | Resultaten (gebruikers, gesprekken, klanten) |
+|---|---|---|---|---|---|---|---|
 
 ## Concepten
 (per lead magnet: snel of grondig, wat in elke stap gekozen werd, de prompts voor Lovable met de aannames, de bijsturingen, waar de e-mailadressen terechtkomen en het online adres)
 
 ## Open punten
 (per lead magnet: wat nog te bepalen is, bv. datum, gastspreker, toestemming van een klant)
+
+## Voor versie 2
+(per lead magnet: wat niet in de eerste, kleinste versie zit en later kan)
+
+## Verspreiding en meten
+(per lead magnet: hoe hij gedeeld wordt (post, berichten, Featured op het profiel, e-mailhandtekening), de datum om na een maand te meten, en wat er dan gemeten werd: gebruikers, gesprekken, klanten)
 
 ## Berichten
 (per lead magnet: de gekozen berichten en opvolgberichten, en de cijfers: verstuurd, antwoorden, ja op de gratis waarde, gesprekken)
